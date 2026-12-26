@@ -1,0 +1,24 @@
+{
+  "kind": "module",
+  "id": "com.tigernyang.mohum",
+  "name": "모험냥이 스캐너·네비",
+  "summary": "발견물 목록과 세계지도를 읽어 모험냥이 도감에 등록하고, 지도에 내 배를 보여 줍니다.",
+  "publisher": { "id": "com.tigernyang", "name": "타이거냥이" },
+  "repository": "nakhunn-png/mohum-module",
+  "license": "MIT",
+  "advanced": {
+    "explanation": "sidecar.resident는 게임 화면의 발견물 목록·세계지도·측량 좌표를 읽는 mohum-side.exe를 켜 두는 데 씁니다. service.background는 그 프로그램과 패널을 잇는 데 씁니다. 읽은 것은 이 PC의 브라우저에 열린 모험냥이로만 보내고 인터넷에 올리지 않습니다. 게임에 키·마우스를 보내거나 게임 메모리를 읽지 않습니다."
+  },
+  "versions": [
+    {
+      "version": "1.1.0",
+      "releasedAt": "2026-12-26T16:32:28Z",
+      "compatibility": { "minimumManagerVersion": "2.2.3" },
+      "capabilities": ["messages.local", "notifications.show", "service.background", "sidecar.allGameClients", "sidecar.resident", "storage.local"],
+      "download": {
+        "url": "https://github.com/nakhunn-png/mohum-module/releases/download/v1.1.0/mohum-1.1.0.dho-module",
+        "fileName": "mohum-1.1.0.dho-module"
+      }
+    }
+  ]
+}
